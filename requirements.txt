@@ -1,0 +1,4 @@
+colorama
+rich
+tqdm
+rapidfuzz
